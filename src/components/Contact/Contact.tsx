@@ -166,6 +166,10 @@ export default function Contact() {
         <a className="privacy-link" href="/privacy">
           {state.language === "english" ? "Datenschutz" : "Privacy Policy"}
         </a>
+        {" "}
+        <a className="privacy-link" href="/terms">
+          {state.language === "english" ? "Nutzungsbedingungen" : "Terms"}
+        </a>
       </p>
     </div>
   );
