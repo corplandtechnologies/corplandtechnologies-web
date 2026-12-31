@@ -5,8 +5,8 @@
   "workers_dev": false,
   "preview_urls": false,
   "routes": [
-    { "pattern": "corplandtechnologies.com", "custom_domain": true },
-    { "pattern": "www.corplandtechnologies.com", "custom_domain": true }
+    { "pattern": "corplandtechnologies.com/*", "zone_name": "corplandtechnologies.com" },
+    { "pattern": "www.corplandtechnologies.com/*", "zone_name": "corplandtechnologies.com" }
   ],
   "assets": {
     "directory": "./build",
