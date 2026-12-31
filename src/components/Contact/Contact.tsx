@@ -158,6 +158,15 @@ export default function Contact() {
           </button>
         </motion.section>
       </div>
+
+      <p className={`${state.darkmode ? "dark-eyebrow" : "light-phrase"}`}>
+        {state.language === "english"
+          ? "Mit der Google Anmeldung erstellen wir Ihre Corpland ID aus Name, E-Mail und Foto. "
+          : "Sign in with Google uses your name, email and photo to create your Corpland ID. "}
+        <a className="privacy-link" href="/privacy">
+          {state.language === "english" ? "Datenschutz" : "Privacy Policy"}
+        </a>
+      </p>
     </div>
   );
 }
